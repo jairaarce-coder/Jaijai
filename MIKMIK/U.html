@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Mikmik!</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #fce4ec;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #e91e63;
+      font-size: 3em;
+      margin-top: 20px;
+    }
+    p {
+      font-size: 1.3em;
+      color: #444;
+      max-width: 800px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    .video-container {
+      margin-top: 50px;
+    }
+    video {
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      width: 80%;
+      max-width: 700px;
+    }
+    .music-controls {
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      background: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1em;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    button:hover {
+      background: #ad1457;
+    }
+      body {
+    font-family: 'Arial', sans-serif;
+    background: #fce4ec;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+  }
+
+  /* your existing styles for h1, p, video, etc. */
+
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px auto;
+    max-width: 800px;
+  }
+  .gallery img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+  }
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+  .special-message {
+  font-size: 1.3em;
+  color: #e91e63;
+  font-weight: bold;
+  margin: 30px auto;
+  }
+  .birthday-message {
+    font-family: Arial, sans-serif;
+  font-size: 1.2em;
+  color: #000000;   /* black */
+  font-weight: normal; /* not bold */
+  text-align: center;
+  line-height: 1.6;
+  margin: 30px auto;
+  max-width: 800px;
+  }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #000;
+  text-align: center;
+  overflow-x: hidden;
+  position: relative;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Confetti dots BEHIND content */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.6) 2px, transparent 2px);
+  background-size: 50px 50px;
+  animation: confettiMove 10s linear infinite;
+  pointer-events: none;
+  z-index: -1; /* pushes it behind */
+}
+
+@keyframes confettiMove {
+  from { background-position: 0 0; }
+  to { background-position: 100px 100px; }
+}
+  </style>
+</head>
+<body>
+
+  <!-- Music Controls (Top Center) -->
+  <div class="music-controls">
+    <button onclick="toggleMusic()">🎵 Play/Pause Music</button>
+  </div>
+
+  <h1>HAPPY BIRTHDAY, MY MIKMIK!!! ❤️🎉</h1>
+
+  <!-- Floating Cake -->
+<div class="cake">🎂</div>
+
+<style>
+  .cake {
+    font-size: 4em;
+    margin: 20px 0;
+    animation: floatCake 3s ease-in-out infinite;
+  }
+
+  @keyframes floatCake {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+  }
+
+</style>
+
+  <!-- Birthday message (replace your old <p> blocks with this) -->
+<p class="birthday-message">
+  My dearest greatest smartest prettiest love,<br>
+  ITS YOUR DAY !!! YEYYYY LET'S CELEBRATE KAHIT AYAW MU MWAHAHAHA<br>
+  It's a special day to honor the most amazing person in my life - YOU! (WOW)<br>
+  You make me the happiest person alive, I'm so thankful for every moment we share together.<br>
+  On your birthday, I wish you all the happiness, love, and success in the world.<br>
+  You deserve nothing but the best because you are simply the best to me.<br>
+  I hope this year brings you endless joy, love, and blessings.<br>
+  Always remember that I will be here whenever you need someone to talk to oke???.<br>
+  I love you more than words can express darling. I really hope you know that ;)<br><br>
+  <em>PS. I TRIED CODING ALL AFTERNOON hJKASHDKHA DALDALAN LANG KAMI NI GPT.</em>
+</p>
+
+
+  <!-- Video Section at the Bottom -->
+  <div class="video-container">
+    <video id="myVideo" controls autoplay muted>
+      <source src="1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+    </div> <!-- closes video-container -->
+
+<p class="special-message">I hope we get to spend more time and make more memories together &lt;3</p>
+
+  <!-- Photo Gallery -->
+  <div class="gallery">
+    <img src="1.JPG" alt="Us together">
+    <img src="2.JPG" alt="Happy moments">
+    <img src="3.JPG" alt="Memories">
+    <img src="4.JPG" alt="Love">
+    <img src="5.JPG" alt="Fun times">
+    <img src="6.JPG" alt="Adventures">
+    <img src="7.JPG" alt="Smiles">
+    <img src="8.JPG" alt="Happiness">
+    <img src="11.JPG" alt="Joy">
+    <img src="12.JPG" alt="Togetherness">
+  </div>
+
+  <!-- Solo Picture with Message -->
+<div class="solo-picture">
+  <img src="9.JPG" alt="My Love">
+  <img src="10.JPG" alt="My Beautiful Love">
+  <p>YOU ARE SO BEAUTIFUL MIKMIIIIIIIK !!! 💕</p>
+</div>
+
+<style>
+  .solo-picture {
+    margin: 40px auto;
+    text-align: center;
+  }
+  .solo-picture img {
+    width: 250px; /* adjust size as needed */
+    max-width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    margin-bottom: 15px;
+  }
+  .solo-picture p {
+    font-size: 1.3em;
+    color: #e91e63;
+    font-weight: bold;
+  }
+</style>
+
+  <!-- Background Music -->
+  <audio id="bg-music" loop>
+    <source src="If.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script>
+    const music = document.getElementById("bg-music");
+    function toggleMusic() {
+      if (music.paused) {
+        music.play();
+      } else {
+        music.pause();
+      }
+    }
+
+    // 🎥 Video Slideshow Logic
+    const videoList = ["1.mp4", "2.mp4", "3.MP4", "4.mp4", "5.mp4", "6.mp4", "7.mp4", "8.mp4", "9.mp4", "10.mp4", "11.mp4", "12.MP4", "13.MOV"];
+    let current = 0;
+    const vid = document.getElementById("myVideo");
+
+    vid.addEventListener("ended", () => {
+      current = (current + 1) % videoList.length; // loops back after last video
+      vid.src = videoList[current];
+      vid.play();
+    });
+  </script>
+
+</body>
+</html>
